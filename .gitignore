@@ -1,0 +1,41 @@
+# Visual Studio / .NET build outputs
+.vs/
+[Bb]in/
+[Oo]bj/
+[Aa]rtifacts/
+[Pp]ublish/
+TestResults/
+*.user
+*.suo
+*.rsuser
+*.userosscache
+*.sln.docstates
+*.nupkg
+*.snupkg
+*.log
+
+# Local IDE and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini
+__pycache__/
+*.py[cod]
+
+# Credentials and machine-specific configuration
+.env
+.env.*
+!.env.example
+secrets.json
+secrets.*.json
+**/UserSecrets/
+appsettings.Local.json
+appsettings.Development.json
+appsettings.*.local.json
+*.pfx
+*.p12
+*.pem
+*.key
+*.publishsettings
+*.pubxml.user
